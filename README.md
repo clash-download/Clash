@@ -1,4 +1,4 @@
-# Clash 下载导航 (2026年12月最新)
+# Clash 下载导航｜全平台客户端最新版与使用教程
 Clash下载导航为您汇总和实时更新 Clash客户端软件的最新版本，方便您查找和下载，建议 `Star` ↗️掌握更新动态。
 
 [五年老机场，80+稳定节点。点此免费试用👆](https://qiaomimi.de/#/register?code=Github)
